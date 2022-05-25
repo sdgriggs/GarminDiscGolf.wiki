@@ -93,7 +93,7 @@ vívoactive® 4S | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.3.0 | M
 vívoactive® HR | 148 x 205 | rectangle | Memory-In-Pixel (64 colors) | 2.4.0 | Meets API, Display Needs Testing
 
 
-* Last update for version 1.0*
+*Last update for version 1.0*
 
 
 
