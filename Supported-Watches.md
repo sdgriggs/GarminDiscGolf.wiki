@@ -11,7 +11,7 @@ Watch Name | Resolution | Shape | Display Type | API Level | Status
 -- | -- | -- | -- | -- | --
 Approach® S60 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 2.4.0 | Too Old
 Approach® S62 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Too Old
-Captain Marvel | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing 
+Captain Marvel | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Error on playtone, DiscGolfTrackerApp.mc:43
 D2™ Air | 390 x 390 | round | AMOLED | 3.2.0 | Meets API, Display Needs Testing 
 D2™ Air X10 | 416 x 416 | round | AMOLED | 4.0.0 | Meets API, Display Needs Testing 
 D2™ Bravo | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Too Old
