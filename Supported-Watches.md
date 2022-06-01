@@ -48,18 +48,18 @@ fēnix® 7S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Meets 
 fēnix® 7X / tactix® 7 / quatix® 7X Solar | 280 x 280 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Meets API, Display Needs Testing
 fēnix® Chronos | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API, Display Needs Testing
 First Avenger | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing
-Forerunner® 230 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
+Forerunner® 230 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 235 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 245 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
 Forerunner® 245 Music | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
-Forerunner® 45 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Meets API, Display Needs Testing 
-Forerunner® 55 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 3.2.0 | Meets API, Display Needs Testing
-Forerunner® 630 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
+Forerunner® 45 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Meets API, But Can't Be Found In Edit Products For Testing
+Forerunner® 55 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 3.2.0 | Meets API, Text Occasionally Goes Off Screen (Add More Text Areas When Possible To Fix)
+Forerunner® 630 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 645 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 Forerunner® 645 Music | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 Forerunner® 735xt | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 2.4.0 | Supported
-Forerunner® 745 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Meets API & Display, Needs Testing
-Forerunner® 920XT | 205 x 148 | rectangle | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
+Forerunner® 745 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Meets API, Text Occasionally Goes Off Screen (Add More Text Areas When Possible To Fix)
+Forerunner® 920XT | 205 x 148 | rectangle | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 935 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API & Display, Needs Testing
 Forerunner® 945 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Meets API & Display, Needs Testing
 Forerunner® 945 LTE | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
