@@ -52,10 +52,10 @@ Forerunner® 230 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.
 Forerunner® 235 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 245 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
 Forerunner® 245 Music | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
-Forerunner® 255 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Meets API, Cannot Be Tested Yet
-Forerunner® 255 Music | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Meets API, Cannot Be Tested Yet
-Forerunner® 255s | 218 x 218 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Meets API, Cannot Be Tested Yet
-Forerunner® 255s Music | 218 x 218 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Meets API, Cannot Be Tested Yet
+Forerunner® 255 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
+Forerunner® 255 Music | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
+Forerunner® 255s | 218 x 218 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
+Forerunner® 255s Music | 218 x 218 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
 Forerunner® 45 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Meets API, But Can't Be Found In Edit Products For Testing
 Forerunner® 55 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 3.2.0 | Supported
 Forerunner® 630 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
@@ -67,7 +67,7 @@ Forerunner® 920XT | 205 x 148 | rectangle | Memory-In-Pixel (16 colors) | 1.4
 Forerunner® 935 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 Forerunner® 945 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
 Forerunner® 945 LTE | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
-Forerunner® 955 / Solar | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Meets API, Cannot Be Tested Yet
+Forerunner® 955 / Solar | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
 Garmin Swim™ 2 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Meets API, Display Needs Testing 
 Instinct® 2 / Solar / Dual Power / dēzl Edition | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Meets API, Display Needs Testing
 Instinct® 2S / Solar / Dual Power | 163 x 156 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Meets API, Display Needs Testing
