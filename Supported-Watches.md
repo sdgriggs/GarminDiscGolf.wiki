@@ -61,7 +61,7 @@ Forerunner® 255s | 218 x 218 | round | Memory-In-Pixel (64 colors) | 4.1.0 | 
 Forerunner® 255s Music | 218 x 218 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
 Forerunner® 45 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Meets API, But Can't Be Found In Edit Products For Testing
 Forerunner® 55 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 3.2.0 | Supported
-Forerunner® 630 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
+Forerunner® 630 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Unsupported on Display Grounds (Touchscreen With No Swipe Back Method)
 Forerunner® 645 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 Forerunner® 645 Music | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 Forerunner® 735xt | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 2.4.0 | Supported
@@ -91,7 +91,7 @@ Venu™ 2 Plus | 416 x 416 | round | AMOLED | 4.1.0 | Meets API, Display Needs
 Venu™ 2 System 5 Preview | 416 x 416 | round | AMOLED | 4.1.0 | Meets API, Display Needs Testing
 Venu™ 2S | 360 x 360 | round | AMOLED | 4.1.0 | Meets API, Display Needs Testing
 Venu™ Mercedes-Benz® Collection | 390 x 390 | round | AMOLED | 3.2.0 | Meets API, Display Needs Testing
-vívoactive® | 205 x 148 | rectangle | Memory-In-Pixel (64 colors) | 1.4.0 | Unsupported on Display Grounds 
+vívoactive® | 205 x 148 | rectangle | Memory-In-Pixel (64 colors) | 1.4.0 | Unsupported on Display Grounds (Touchscreen With No Swipe Back Method)
 vívoactive® 3 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 vívoactive® 3 Mercedes-Benz® Collection | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported
 vívoactive® 3 Music | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
