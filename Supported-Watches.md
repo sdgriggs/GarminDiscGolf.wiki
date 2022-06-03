@@ -40,17 +40,17 @@ fēnix® 5S | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Suppor
 fēnix® 5S Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 fēnix® 5X / tactix® Charlie | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 fēnix® 5X Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
-fēnix® 6 / 6 Solar / 6 Dual Power | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0  | Meets API, Display Needs Testing
-fēnix® 6 Pro / 6 Sapphire / 6 Pro Solar / 6 Pro Dual Power / quatix® 6 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0  | Meets API, Display Needs Testing
-fēnix® 6 Pro System 5 Preview | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.3.0  | Meets API, Display Needs Testing
-fēnix® 6S / 6S Solar / 6S Dual Power | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-fēnix® 6S Pro / 6S Sapphire / 6S Pro Solar / 6S Pro Dual Power | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-fēnix® 6X Pro / 6X Sapphire / 6X Pro Solar / tactix® Delta Sapphire / Delta Solar / Delta Solar - Ballistics Edition / quatix® 6X / 6X Solar / 6X Dual Power | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing
-fēnix® 7 / quatix® 7 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Meets API, Display Needs Testing
-fēnix® 7S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Meets API & Display, Needs Testing
-fēnix® 7X / tactix® 7 / quatix® 7X Solar | 280 x 280 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Meets API, Display Needs Testing
-fēnix® Chronos | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API, Display Needs Testing
-First Avenger | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing
+fēnix® 6 / 6 Solar / 6 Dual Power | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0  | Supported
+fēnix® 6 Pro / 6 Sapphire / 6 Pro Solar / 6 Pro Dual Power / quatix® 6 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0  | Supported
+fēnix® 6 Pro System 5 Preview | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.3.0  | Supported
+fēnix® 6S / 6S Solar / 6S Dual Power | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+fēnix® 6S Pro / 6S Sapphire / 6S Pro Solar / 6S Pro Dual Power | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+fēnix® 6X Pro / 6X Sapphire / 6X Pro Solar / tactix® Delta Sapphire / Delta Solar / Delta Solar - Ballistics Edition / quatix® 6X / 6X Solar / 6X Dual Power | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+fēnix® 7 / quatix® 7 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Supported
+fēnix® 7S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Supported
+fēnix® 7X / tactix® 7 / quatix® 7X Solar | 280 x 280 | round | Memory-In-Pixel (64 colors) | 4.0.0 | Supported
+fēnix® Chronos | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
+First Avenger | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 Forerunner® 230 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 235 | 215 x 180 | semi-round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
 Forerunner® 245 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
@@ -71,9 +71,9 @@ Forerunner® 935 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | S
 Forerunner® 945 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.3.0 | Supported
 Forerunner® 945 LTE | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 Forerunner® 955 / Solar | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4.1.0 | Supported
-Garmin Swim™ 2 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Meets API, Display Needs Testing 
-Instinct® 2 / Solar / Dual Power / dēzl Edition | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Meets API, Display Needs Testing
-Instinct® 2S / Solar / Dual Power | 163 x 156 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Meets API, Display Needs Testing
+Garmin Swim™ 2 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Unsupported -- Doesn't Support Apps
+Instinct® 2 / Solar / Dual Power / dēzl Edition | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Unsupported -- Display Partially Blocked
+Instinct® 2S / Solar / Dual Power | 163 x 156 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Unsupported -- Display Partially Blocked
 MARQ® Adventurer | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
 MARQ® Athlete | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
 MARQ® Aviator | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
