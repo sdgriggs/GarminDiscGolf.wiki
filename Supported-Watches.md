@@ -2,42 +2,44 @@
 Display Name | Input Style | Example Watch
 -|-|-
 240 x 240 Memory-In-Pixel Display | 5 Button | Forerunner 245
+240 x 240 Memory-In-Pixel Display | TS & 5 Button | fēnix® 5
 240 x 240 Memory-In-Pixel Display | TS & 1 Button | vívoactive® 3
 205 x 148 Memory-In-Pixel Display | TS & 2 Button | vívoactive®
+
 ## Oldest API Version
 1.4.0
 
 ## Watch Matrix
 Watch Name | Resolution | Shape | Display Type | API Level | Status
 -- | -- | -- | -- | -- | --
-Approach® S60 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 2.4.0 | Meets API, Display Needs Testing 
-Approach® S62 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Meets API, Display Needs Testing 
-Captain Marvel | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing 
-D2™ Air | 390 x 390 | round | AMOLED | 3.2.0 | Meets API, Display Needs Testing 
-D2™ Air X10 | 416 x 416 | round | AMOLED | 4.0.0 | Meets API, Display Needs Testing 
-D2™ Bravo | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
-D2™ Bravo Titanium | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
-D2™ Charlie | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Meets API, Display Needs Testing 
-D2™ Delta | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API & Display, Needs Testing
-D2™ Delta PX | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0  | Meets API & Display, Needs Testing
-D2™ Delta S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API & Display, Needs Testing
-D2™ Mach 1 | 416 x 416 | round | AMOLED | 4.0.0 | Meets API, Display Needs Testing 
-Darth Vader™ | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-Descent™ G1 / G1 Solar | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Meets API & Display, Needs Testing
-Descent™ Mk1 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Meets API, Display Needs Testing 
-Descent™ Mk2 / Descent™ Mk2i | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing
-Descent™ Mk2 S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-Enduro™ | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API Display Needs Testing
+Approach® S60 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 2.4.0 | Supported 
+Approach® S62 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported 
+Captain Marvel | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+D2™ Air | 390 x 390 | round | AMOLED | 3.2.0 | Supported
+D2™ Air X10 | 416 x 416 | round | AMOLED | 4.0.0 | Supported
+D2™ Bravo | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
+D2™ Bravo Titanium | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
+D2™ Charlie | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported
+D2™ Delta | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
+D2™ Delta PX | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0  | Supported
+D2™ Delta S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
+D2™ Mach 1 | 416 x 416 | round | AMOLED | 4.0.0 | Supported
+Darth Vader™ | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+Descent™ G1 / G1 Solar | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Supported
+Descent™ Mk1 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported
+Descent™ Mk2 / Descent™ Mk2i | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+Descent™ Mk2 S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+Enduro™ | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 epix™ | 205 x 148 | rectangle | Memory-In-Pixel (64 colors) | 1.2.0 | Too Old (But Probably Could Be Supported By Changing API Version to 1.2.0)
-epix™ (Gen 2) / quatix® 7 Sapphire | 416 x 416 | round | AMOLED | 4.0.0 | Meets API, Display Needs Testing
-fēnix® 3 / tactix® Bravo / quatix® 3 | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
-fēnix® 3 HR | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Meets API, Display Needs Testing 
-fēnix® 5 / quatix® 5 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API & Display, Needs Testing
-fēnix® 5 Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-fēnix® 5S | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API, Display Needs Testing
-fēnix® 5S Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-fēnix® 5X / tactix® Charlie | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Meets API & Display, Needs Testing
-fēnix® 5X Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
+epix™ (Gen 2) / quatix® 7 Sapphire | 416 x 416 | round | AMOLED | 4.0.0 | Supported
+fēnix® 3 / tactix® Bravo / quatix® 3 | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported 
+fēnix® 3 HR | 218 x 218 | round | Memory-In-Pixel (16 colors) | 1.4.0 | Supported
+fēnix® 5 / quatix® 5 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
+fēnix® 5 Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+fēnix® 5S | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
+fēnix® 5S Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+fēnix® 5X / tactix® Charlie | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
+fēnix® 5X Plus | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 fēnix® 6 / 6 Solar / 6 Dual Power | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0  | Meets API, Display Needs Testing
 fēnix® 6 Pro / 6 Sapphire / 6 Pro Solar / 6 Pro Dual Power / quatix® 6 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0  | Meets API, Display Needs Testing
 fēnix® 6 Pro System 5 Preview | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.3.0  | Meets API, Display Needs Testing
