@@ -3,8 +3,6 @@ Display Name | Input Style | Example Watch
 -|-|-
 240 x 240 Memory-In-Pixel Display | 5 Button | Forerunner 245
 240 x 240 Memory-In-Pixel Display | TS & 1 Button | vívoactive® 3
-260 x 260 Memory-In-Pixel Display | TS & 1 Button | vívoactive® 4
-218 x 218 Memory-In-Pixel Display | TS & 1 Button | vívoactive® 4S
 205 x 148 Memory-In-Pixel Display | TS & 2 Button | vívoactive®
 ## Oldest API Version
 1.4.0
