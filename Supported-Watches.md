@@ -1,4 +1,4 @@
-## Known Display Types
+## Known Display & Input Types
 Display Name | Input Style | Example Watch
 -|-|-
 240 x 240 Memory-In-Pixel Display | 5 Button | Forerunner 245
