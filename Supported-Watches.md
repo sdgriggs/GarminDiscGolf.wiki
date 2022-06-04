@@ -74,23 +74,23 @@ Forerunner® 955 / Solar | 260 x 260 | round | Memory-In-Pixel (64 colors) | 4
 Garmin Swim™ 2 | 208 x 208 | round | Memory-In-Pixel (8 colors) | 1.4.0 | Unsupported -- Doesn't Support Apps
 Instinct® 2 / Solar / Dual Power / dēzl Edition | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Unsupported -- Display Partially Blocked
 Instinct® 2S / Solar / Dual Power | 163 x 156 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Unsupported -- Display Partially Blocked
-MARQ® Adventurer | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Athlete | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Aviator | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Captain / MARQ® Captain: American Magic Edition | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Commander | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Driver | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Expedition | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-MARQ® Golfer | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API & Display, Needs Testing
-Rey™ | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Meets API, Display Needs Testing
-Venu® Sq | 240 x 240 | rectangle | Transflective Liquid-Crystal (High Color) | 3.3.0 | Meets API & Display, Needs Testing
-Venu® Sq. Music Edition | 240 x 240 | rectangle | Transflective Liquid-Crystal (High Color) | 3.3.0 | Meets API & Display, Needs Testing
-Venu™ | 390 x 390 | round | AMOLED | 3.3.0 | Meets API, Display Needs Testing
-Venu™ 2 | 416 x 416 | round | AMOLED | 4.1.0 | Meets API, Display Needs Testing
-Venu™ 2 Plus | 416 x 416 | round | AMOLED | 4.1.0 | Meets API, Display Needs Testing
-Venu™ 2 System 5 Preview | 416 x 416 | round | AMOLED | 4.1.0 | Meets API, Display Needs Testing
-Venu™ 2S | 360 x 360 | round | AMOLED | 4.1.0 | Meets API, Display Needs Testing
-Venu™ Mercedes-Benz® Collection | 390 x 390 | round | AMOLED | 3.2.0 | Meets API, Display Needs Testing
+MARQ® Adventurer | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Athlete | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Aviator | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Captain / MARQ® Captain: American Magic Edition | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Commander | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Driver | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Expedition | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+MARQ® Golfer | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+Rey™ | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
+Venu® Sq | 240 x 240 | rectangle | Transflective Liquid-Crystal (High Color) | 3.3.0 | Supported
+Venu® Sq. Music Edition | 240 x 240 | rectangle | Transflective Liquid-Crystal (High Color) | 3.3.0 | Supported
+Venu™ | 390 x 390 | round | AMOLED | 3.3.0 | Supported
+Venu™ 2 | 416 x 416 | round | AMOLED | 4.1.0 | Supported
+Venu™ 2 Plus | 416 x 416 | round | AMOLED | 4.1.0 | Supported
+Venu™ 2 System 5 Preview | 416 x 416 | round | AMOLED | 4.1.0 | Supported
+Venu™ 2S | 360 x 360 | round | AMOLED | 4.1.0 | Supported
+Venu™ Mercedes-Benz® Collection | 390 x 390 | round | Supported
 vívoactive® | 205 x 148 | rectangle | Memory-In-Pixel (64 colors) | 1.4.0 | Supported
 vívoactive® 3 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 vívoactive® 3 Mercedes-Benz® Collection | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported
