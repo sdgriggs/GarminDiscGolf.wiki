@@ -12,7 +12,7 @@ Display Name | Input Style | Example Watch
 ## Watch Matrix
 Watch Name | Resolution | Shape | Display Type | API Level | Status
 -- | -- | -- | -- | -- | --
-Approach® S60 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 2.4.0 | Supported 
+Approach® S60 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 2.4.0 | NOT Supported 
 Approach® S62 | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported 
 Captain Marvel | 218 x 218 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 D2™ Air | 390 x 390 | round | AMOLED | 3.2.0 | Supported
@@ -25,7 +25,7 @@ D2™ Delta PX | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0  | Su
 D2™ Delta S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.1.0 | Supported
 D2™ Mach 1 | 416 x 416 | round | AMOLED | 4.0.0 | Supported
 Darth Vader™ | 260 x 260 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
-Descent™ G1 / G1 Solar | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Supported
+Descent™ G1 / G1 Solar | 176 x 176 | semi-octagon | Transflective Liquid-Crystal (Single Color) | 3.2.0 | Not Supported b/c Weird Circle
 Descent™ Mk1 | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.0.0 | Supported
 Descent™ Mk2 / Descent™ Mk2i | 280 x 280 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
 Descent™ Mk2 S | 240 x 240 | round | Memory-In-Pixel (64 colors) | 3.2.0 | Supported
